@@ -1,0 +1,5 @@
+node_modules/
+client/dist/
+server/campusfix.db
+server/campusfix.db-journal
+*.log
